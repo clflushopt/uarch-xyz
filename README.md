@@ -28,9 +28,16 @@ due to the ethics policy of [pwn.college] I did not release exploits or
 other tools I wrote while working through the module so you get the chance
 to learn by yourself.
 
+In [cache_timing_single.c](cache_timing_single.c) we demonstrate what an
+experiment should look like i.e. how to fence, flush caches and enforce
+certain access patterns via tricks like using XOR-indexing which prevents
+hardware prefetching and creating dependency chains to ensure measurements
+make sense.
+
 In [cache_timing.c](cache_timing.c) we demo how to run a single experiment and collect data
 on it; there are two visualizer helper scripts one is for text based terminals
-and one that uses `matplotlib` to generate nice plots.
+and one that uses `matplotlib` to generate nice plots. This file functions more like
+a scaffold that you can further improve on.
 
 Here are some nice plots.
 
