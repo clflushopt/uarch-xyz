@@ -103,7 +103,7 @@ int main(int argc, char **argv) {
   uint64_t avg_time = avg(timings, N);
 
   printf("Recorded access timings : \n");
-  printf("Max access took: %ld cycles\n", max_time);
-  printf("Min access took: %ld cycles\n", min_time);
-  printf("Average access was: %ld cycles\n", avg_time);
+  printf("Max access took: %llu cycles\n", max_time);
+  printf("Min access took: %llu cycles\n", min_time);
+  printf("Average access was: %llu cycles\n", avg_time);
 }

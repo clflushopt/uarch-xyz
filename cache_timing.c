@@ -24,6 +24,8 @@ uint64_t access_and_time(void *p) {
 
     *(volatile char*)p;  // Access the memory (read)
 
+    // We can use __rdtscp which is serializing so we don't have
+    // to fence.
     _mm_mfence();  // Ensure the memory read is complete
     end = __rdtsc();
     _mm_mfence();  // Ensure rdtsc is executed
